@@ -71,9 +71,20 @@ export function Header() {
                 <ArrowRight size={18} aria-hidden="true" />
               </a>
             ))}
-            <a href="#contact" className="button" onClick={() => setOpen(false)}>
+            <button
+              className="button"
+              onClick={() => {
+                setOpen(false);
+
+                setTimeout(() => {
+                  document.getElementById("contact")?.scrollIntoView({
+                    behavior: "smooth",
+                  });
+                }, 0);
+              }}
+            >
               Start a conversation
-            </a>
+            </button>
           </motion.div>
         )}
       </AnimatePresence>

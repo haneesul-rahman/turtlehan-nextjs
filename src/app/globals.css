@@ -1881,6 +1881,7 @@ footer .footer-grid > div:not(:first-child) > a:hover {
   .nav-wrap {
     width: calc(100% - 32px);
     height: 64px;
+    justify-content: space-between;
   }
   .desktop-cta {
     display: none;
@@ -2163,8 +2164,8 @@ footer .footer-grid > div:not(:first-child) > a:hover {
   }
   .footer-bottom {
     align-items: flex-start;
-    flex-direction: column;
     gap: 8px;
+    width: 100%;
   }
 }
 
